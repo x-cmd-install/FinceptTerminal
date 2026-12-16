@@ -38,7 +38,7 @@ Total: **1,574,044** lines of code across **4374** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 34,785 · **Forks**: 4,975 · **Open issues**: 173 · **Contributors**: 47
+- **Stars**: 34,805 · **Forks**: 4,976 · **Open issues**: 173 · **Contributors**: 47
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **1,574,044** lines of code across **4374** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 1 | 1 | 1 | 1 | 6 | 1 |
-| last60d | 2026-10-16 | 2 | 6 | 1 | 9 | 6 | 22 |
-| 90d | 2026-09-16 | 3 | 7 | 1 | 13 | 10 | 34 |
-| last180d | 2026-06-18 | 8 | 14 | 1 | 30 | 10 | 96 |
-| 360d | 2025-12-20 | 23 | 58 | 1 | 144 | 11 | 620 |
-| last720d | 2024-12-25 | 33 | 112 | 1 | 161 | 11 | 1148 |
+| 30d | 2026-11-16 | 1 | 1 | 1 | 1 | 6 | 1 |
+| last60d | 2026-10-17 | 2 | 6 | 1 | 8 | 6 | 22 |
+| 90d | 2026-09-17 | 3 | 7 | 1 | 12 | 9 | 34 |
+| last180d | 2026-06-19 | 8 | 14 | 1 | 30 | 10 | 96 |
+| 360d | 2025-12-21 | 23 | 58 | 1 | 144 | 11 | 620 |
+| last720d | 2024-12-26 | 33 | 112 | 1 | 161 | 11 | 1148 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for FinceptTerminal lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T21:51:31Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:33:10Z._
