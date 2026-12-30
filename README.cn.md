@@ -14,15 +14,15 @@ x install FinceptTerminal
 
 ## 代码洞察
 
-合计: **1,578,962** 行代码（覆盖前 5 种语言、共 **4383** 个文件）。
+合计: **3,771,683** 行代码（覆盖前 5 种语言、共 **5442** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Cpp | 714,569 | 56,759 | 73,111 | 1623 |
-| TypeScript | 452,861 | 0 | 683 | 11 |
-| Python | 281,299 | 22,898 | 49,675 | 1162 |
-| CHeader | 108,334 | 41,566 | 22,725 | 1506 |
-| Json | 12,084 | 0 | 13 | 81 |
+| TypeScript | 2,411,703 | 85,118 | 4,619 | 14 |
+| Cpp | 891,079 | 60,625 | 85,980 | 2116 |
+| Python | 301,944 | 23,399 | 53,787 | 1239 |
+| CHeader | 142,096 | 49,091 | 28,414 | 1984 |
+| Json | 12,653 | 0 | 13 | 89 |
 
 ## 源代码
 
@@ -32,39 +32,39 @@ x install FinceptTerminal
 
 ## 发布
 
-- **最新版本**: `v4.5.3` (2026-11-18)
-- **最近提交**: 2026-12-28
+- **最新版本**: `v4.5.4` (2026-12-29)
+- **最近提交**: 2026-12-29
 - **Release 含资产**: 6 个
 
 ## 流行度
 
-- **Star**: 35,198 · **Fork**: 5,032 · **开放 issue**: 178 · **贡献者**: 47
+- **Star**: 35,228 · **Fork**: 5,036 · **开放 issue**: 179 · **贡献者**: 47
 
 ## 累计统计
 
-- **发布数**: 36 · **已合并 PR**: 123 · **开放 PR**: 0 · **已关闭 issue**: 174 · **开放 issue**: 4 · **提交数**: 1182
+- **发布数**: 37 · **已合并 PR**: 123 · **开放 PR**: 0 · **已关闭 issue**: 175 · **开放 issue**: 4 · **提交数**: 1196
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 12 | 0 | 6 | 1 | 0 |
-| last60d | 2026-10-30 | 2 | 13 | 0 | 11 | 3 | 0 |
-| 90d | 2026-09-30 | 3 | 17 | 0 | 21 | 3 | 0 |
-| last180d | 2026-07-02 | 8 | 25 | 0 | 41 | 3 | 0 |
-| 360d | 2026-01-03 | 23 | 65 | 0 | 156 | 4 | 0 |
-| last720d | 2025-01-08 | 33 | 121 | 0 | 173 | 4 | 1171 |
+| 30d | 2026-11-30 | 1 | 12 | 0 | 7 | 1 | 30 |
+| last60d | 2026-10-31 | 3 | 13 | 0 | 11 | 3 | 46 |
+| 90d | 2026-10-01 | 4 | 17 | 0 | 22 | 3 | 60 |
+| last180d | 2026-07-03 | 9 | 25 | 0 | 42 | 3 | 102 |
+| 360d | 2026-01-04 | 24 | 65 | 0 | 157 | 4 | 587 |
+| last720d | 2025-01-09 | 34 | 121 | 0 | 174 | 4 | 1185 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [FinceptTerminal-4.5.3-linux-x64.deb](https://github.com/Fincept-Corporation/FinceptTerminal/releases/download/v4.5.3/FinceptTerminal-4.5.3-linux-x64.deb) | 179.6 MiB | `other` |
-| [FinceptTerminal-4.5.3-linux-x86_64.flatpak](https://github.com/Fincept-Corporation/FinceptTerminal/releases/download/v4.5.3/FinceptTerminal-4.5.3-linux-x86_64.flatpak) | 65.7 MiB | `native/linux/x64` |
-| [FinceptTerminal-4.5.3-macos-arm64-setup.dmg](https://github.com/Fincept-Corporation/FinceptTerminal/releases/download/v4.5.3/FinceptTerminal-4.5.3-macos-arm64-setup.dmg) | 271.5 MiB | `native/darwin/arm64` |
-| [FinceptTerminal-4.5.3-windows-x64-setup.exe](https://github.com/Fincept-Corporation/FinceptTerminal/releases/download/v4.5.3/FinceptTerminal-4.5.3-windows-x64-setup.exe) | 193.6 MiB | `native/win/x64` |
-| [updates.json](https://github.com/Fincept-Corporation/FinceptTerminal/releases/download/v4.5.3/updates.json) | 1.4 KiB | `other` |
-| [updates.json.sig](https://github.com/Fincept-Corporation/FinceptTerminal/releases/download/v4.5.3/updates.json.sig) | 89 B | `other` |
+| [FinceptTerminal-4.5.4-linux-x64.deb](https://github.com/Fincept-Corporation/FinceptTerminal/releases/download/v4.5.4/FinceptTerminal-4.5.4-linux-x64.deb) | 199.3 MiB | `other` |
+| [FinceptTerminal-4.5.4-linux-x86_64.flatpak](https://github.com/Fincept-Corporation/FinceptTerminal/releases/download/v4.5.4/FinceptTerminal-4.5.4-linux-x86_64.flatpak) | 85.2 MiB | `native/linux/x64` |
+| [FinceptTerminal-4.5.4-macos-arm64-setup.dmg](https://github.com/Fincept-Corporation/FinceptTerminal/releases/download/v4.5.4/FinceptTerminal-4.5.4-macos-arm64-setup.dmg) | 296.1 MiB | `native/darwin/arm64` |
+| [FinceptTerminal-4.5.4-windows-x64-setup.exe](https://github.com/Fincept-Corporation/FinceptTerminal/releases/download/v4.5.4/FinceptTerminal-4.5.4-windows-x64-setup.exe) | 214.0 MiB | `native/win/x64` |
+| [updates.json](https://github.com/Fincept-Corporation/FinceptTerminal/releases/download/v4.5.4/updates.json) | 1.4 KiB | `other` |
+| [updates.json.sig](https://github.com/Fincept-Corporation/FinceptTerminal/releases/download/v4.5.4/updates.json.sig) | 89 B | `other` |
 
 ## 改进这些数据
 
@@ -75,4 +75,4 @@ FinceptTerminal 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/i
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T08:07:02Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T07:01:51Z._
