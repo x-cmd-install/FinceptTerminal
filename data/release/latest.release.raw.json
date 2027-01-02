@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 209016808,
       "digest": "sha256:5996d52e75d18c0ba4a541ed4004734fb07baf538bee213edb1b832561b07d64",
-      "download_count": 114,
+      "download_count": 163,
       "created_at": "2026-12-29T13:34:16Z",
       "updated_at": "2026-12-29T13:34:25Z",
       "browser_download_url": "https://github.com/Fincept-Corporation/FinceptTerminal/releases/download/v4.5.4/FinceptTerminal-4.5.4-linux-x64.deb"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 89368696,
       "digest": "sha256:c29a9855b6a7b514d0697ad5c85732d0e3b3e24d5bed5d3b1248feff0451c5f4",
-      "download_count": 41,
+      "download_count": 48,
       "created_at": "2026-12-29T13:34:16Z",
       "updated_at": "2026-12-29T13:34:21Z",
       "browser_download_url": "https://github.com/Fincept-Corporation/FinceptTerminal/releases/download/v4.5.4/FinceptTerminal-4.5.4-linux-x86_64.flatpak"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 310444101,
       "digest": "sha256:228e574b182443e114e952173133990f3443be89f59be601d4c642f5043744c1",
-      "download_count": 211,
+      "download_count": 271,
       "created_at": "2026-12-29T13:34:17Z",
       "updated_at": "2026-12-29T13:34:31Z",
       "browser_download_url": "https://github.com/Fincept-Corporation/FinceptTerminal/releases/download/v4.5.4/FinceptTerminal-4.5.4-macos-arm64-setup.dmg"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 224414041,
       "digest": "sha256:c288d7553e6c22f9925e18f23ada4f2c1318f787c29257822fa1777ec3f5681b",
-      "download_count": 601,
+      "download_count": 795,
       "created_at": "2026-12-29T13:34:16Z",
       "updated_at": "2026-12-29T13:34:38Z",
       "browser_download_url": "https://github.com/Fincept-Corporation/FinceptTerminal/releases/download/v4.5.4/FinceptTerminal-4.5.4-windows-x64-setup.exe"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 1450,
       "digest": "sha256:8ec0b758dddd4c9c56083ccf7e6f4727d3fa2f0b535137fdb1291291cde5aa6b",
-      "download_count": 1613,
+      "download_count": 2143,
       "created_at": "2026-12-29T13:34:42Z",
       "updated_at": "2026-12-29T13:34:42Z",
       "browser_download_url": "https://github.com/Fincept-Corporation/FinceptTerminal/releases/download/v4.5.4/updates.json"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 89,
       "digest": "sha256:52c40e09ed9c77b611e9f8455410e13678e2b323483cb5f255c413f3bcfbf53a",
-      "download_count": 1576,
+      "download_count": 2095,
       "created_at": "2026-12-29T13:34:40Z",
       "updated_at": "2026-12-29T13:34:41Z",
       "browser_download_url": "https://github.com/Fincept-Corporation/FinceptTerminal/releases/download/v4.5.4/updates.json.sig"
